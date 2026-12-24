@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon-64.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png">
+    <link rel="icon" type="image/png" sizes="192x192" href="/favicon-192.png">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/style.css">
+    <title>War Of Ages</title>
+</head>
+
+<body>
+    <div id="main-bg"></div>
+    <div id="main-flex">
+        <div id="main-menu" class="menu-box">
+            <img src="/assets/logo.png" alt="War Of Ages Logo" class="logo" />
+            <h1 class="game-title">War Of Ages</h1>
+            <nav class="menu-options">
+                <button class="menu-btn" id="play-btn">Play</button>
+                <button class="menu-btn" id="load-btn">Load</button>
+                <button class="menu-btn" id="options-btn">Options</button>
+                <button class="menu-btn" id="credits-btn">Credits</button>
+            </nav>
+        </div>
+        <footer class="footer">&copy; 2025 ItamiForge</footer>
+    </div>
+
+    <!-- Options Modal -->
+    <div id="options-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Options</h2>
+            <label>Font Size:
+                <select id="font-size-select">
+                    <option value="16">16</option>
+                    <option value="20" selected>20</option>
+                    <option value="24">24</option>
+                    <option value="28">28</option>
+                    <option value="32">32</option>
+                </select>
+            </label>
+            <label><input type="checkbox" id="bgm-toggle" checked /> Background Music</label>
+            <label><input type="checkbox" id="tooltips-toggle" checked /> Tooltips</label>
+            <button class="menu-btn close-modal">Close</button>
+        </div>
+    </div>
+    <!-- Credits Modal -->
+    <div id="credits-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Credits</h2>
+            <ul>
+                <li>Hand Cursor icons by <a href="https://icons8.com/icon/jyuR7tPsCcHb/hand-cursor" target="_blank">Icons8</a></li>
+                <li>Background Music by Sample Author</li>
+                <li>Fonts: Uncial Antiqua, Cinzel</li>
+            </ul>
+            <button class="menu-btn close-modal">Close</button>
+        </div>
+    </div>
+    <script src="/public/menu.js"></script>
+</body>
+</html>

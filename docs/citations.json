@@ -1,0 +1,26 @@
+[
+  {
+    "type": "icon",
+    "name": "Hand Cursor icons",
+    "author": "Icons8",
+    "url": "https://icons8.com/icon/jyuR7tPsCcHb/hand-cursor"
+  },
+  {
+    "type": "audio",
+    "name": "Background Music",
+    "author": "Sample Author",
+    "url": "https://example.com/audio-source"
+  },
+  {
+    "type": "font",
+    "name": "Uncial Antiqua",
+    "author": "Astigmatic",
+    "url": "https://fonts.google.com/specimen/Uncial+Antiqua"
+  },
+  {
+    "type": "font",
+    "name": "Cinzel",
+    "author": "Natanael Gama",
+    "url": "https://fonts.google.com/specimen/Cinzel"
+  }
+]

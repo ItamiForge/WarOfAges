@@ -1,0 +1,74 @@
+### 🧠 Game Overview
+
+- **Title**:War of Age
+- **Genre**:Single-player, real-time strategy (RTS
+- **Inspiration**:Tribal Wars (browser MMO
+- **Platform**:Desktop (Windows/macOS), to be published on Steam and Itch.i
+- **Engine**:Phaser.js (JavaScript
+
+---
+
+### 🎯 Core Gameplay Features
+
+- **Village Management** Player starts with a single villag.
+- **AI Opponents** 10 AI-controlled village.
+- **Barbarian Villages** Hundreds of non-player villages scattered across the ma.
+- **Real-Time Mechanics** Game progresses in real-time but pauses when the player is not activ.
+- **Offline Play** Entirely client-side; no server dependencie.
+
+---
+
+### 🗂️ Project Structure Requirements
+
+- **Scalable Architecture*: Design a folder structure that supports future expansions (e.g., multiple villages, advanced AI behavior).
+- **Modular Design*: Separate concerns (e.g., game logic, UI, AI) into distinct moduls.
+- **Asset Management*: Organize assets (images, sounds, etc.) for easy access and scalabiliy.
+
+---
+
+### 🧩 Technical Specifications
+
+- **Framework*: Phase.js
+- **Languages*: JavaScript (consider TypeScript for type safty)
+- **Data Persistence*: Utilize local storage or IndexedDB for saving game stte.
+- **AI Behavior*: Implement basic AI logic for opponent villages (e.g., resource gathering, attackig).
+
+---
+
+### 📝 Tasks for AI Agent
+
+1. **Project Initialization**:
+  - Set up a Phaser.js project with a scalable folder strucure.
+  - Include sample assets and a basic game oop.
+
+2. **Game State Management**:
+  - Implement a system to save and load game state loclly.
+  - Ensure the game pauses when the player is inacive.
+
+3. **AI Opponent Framework**:
+  - Create a basic AI system for opponent villges.
+  - Include behaviors such as resource management and attacing.
+
+4. **Map Generation**:
+  - Design a system to generate a map with the player's village, AI opponents, and barbarian villges.
+  - Ensure scalability for larger maps in the fuure.
+
+5. **User Interface (UI)**:
+  - Develop a basic UI for village management (e.g., resource display, building optins).
+  - Ensure the UI is modular for future enhancemnts.
+
+---
+
+### 📦 Deliverabls
+
+- A fully functional Phaser.js project with the above features implemnte.
+- Well-documented code with comments explaining key functionaltie.
+- Instructions for building and running the project on Windows and acOS.
+
+---
+
+### 🧠 Additional Noes
+
+- Focus on creating a solid foundation that can be expanded upon in future udats.
+- Prioritize code readability and maintainailiy.
+- Ensure all features are tested and deugged.

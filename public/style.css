@@ -1,0 +1,148 @@
+/*
+  Ensure the game canvas is centered, fills the viewport, and any letterbox space is filled with a neutral color.
+  Prevent scrollbars and stretching. This is professional game layout best practice for browser games.
+*/
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: #eaf6fb url('/assets/bg2.png') center/cover no-repeat;
+  overflow: hidden;
+  font-family: 'Cinzel', 'Uncial Antiqua', serif;
+}
+
+#main-bg {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(120deg, #eaf6fb 0%, #cbe0e6 100%);
+  z-index: 0;
+}
+
+#main-flex {
+  min-height: 100vh;
+  min-width: 100vw;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.menu-box {
+  background: rgba(255,255,255,0.92);
+  border-radius: 24px;
+  box-shadow: 0 8px 32px #0002;
+  padding: 2.5rem 3.5rem 2rem 3.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 2rem;
+  max-width: 95vw;
+}
+
+.logo {
+  width: 90px;
+  margin-bottom: 1.2rem;
+}
+
+.game-title {
+  font-size: 2.8rem;
+  font-family: 'Uncial Antiqua', 'Cinzel', serif;
+  color: #2a3a4a;
+  margin-bottom: 2.2rem;
+  letter-spacing: 0.08em;
+  text-shadow: 0 2px 8px #b6d0e2;
+}
+
+.menu-options {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  width: 220px;
+}
+
+.menu-btn {
+  font-size: 1.3rem;
+  font-family: inherit;
+  padding: 0.8rem 0;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(90deg, #b3d0ff 0%, #eaf6fb 100%);
+  color: #1a2a3a;
+  box-shadow: 0 2px 8px #b6d0e2;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+.menu-btn:hover, .menu-btn:focus {
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 4px 16px #2563eb44;
+  outline: none;
+}
+
+.footer {
+  color: #6a7a8a;
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  letter-spacing: 0.04em;
+}
+
+/* Modal Styles */
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(30,40,60,0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+}
+.modal.hidden {
+  display: none;
+}
+.modal-content {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 8px 32px #0003;
+  padding: 2rem 2.5rem;
+  min-width: 320px;
+  max-width: 90vw;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  align-items: flex-start;
+}
+.modal-content h2 {
+  margin-top: 0;
+  color: #2563eb;
+  font-size: 1.6rem;
+}
+.modal-content label, .modal-content ul {
+  font-size: 1.1rem;
+  color: #2a3a4a;
+}
+.modal-content ul {
+  margin: 0 0 0.5rem 1.2rem;
+}
+.modal-content a {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  .menu-box {
+    padding: 1.2rem 0.5rem 1.2rem 0.5rem;
+  }
+  .game-title {
+    font-size: 2rem;
+  }
+  .menu-options {
+    width: 100%;
+  }
+  .modal-content {
+    min-width: 90vw;
+    padding: 1rem 0.5rem;
+  }
+}
